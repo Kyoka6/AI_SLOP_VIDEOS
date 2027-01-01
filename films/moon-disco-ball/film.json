@@ -1,0 +1,18 @@
+{
+ "title": "Moon disco ball",
+ "prompt": "Turn the Moon into a giant disco ball",
+ "voice": {"ref": "fenrir", "exaggeration": 0.7, "temperature": 0.75, "pace": 3.2},
+ "lines": [
+  {"shot": "cement", "say": "First, cover|the entire Moon|in wet cement,", "gap": 0.15},
+  {"shot": "tiles",  "say": "then press on|forty million|giant mirrors.", "gap": 0.2},
+  {"shot": "motor",  "say": "Next, bolt|a motor|the size of Texas|to the top,", "gap": 0.15},
+  {"shot": "lamp",   "say": "and park|the brightest spotlight|ever built|in orbit.", "gap": 0.2},
+  {"shot": "on",     "say": "Now|switch it on!", "gap": 1.9},
+  {"shot": "party",  "say": "Congratulations!|The whole planet|is now|a dance floor."}
+ ],
+ "shots": {"press": "tiles:2-0.05"},
+ "marks": {"light": "on:1+0.45"},
+ "hold": 4.2,
+ "hot": ["wet cement", "giant mirrors", "switch it on", "a dance floor"],
+ "music": {"mood": "epic", "key": "A", "climax": "light"}
+}

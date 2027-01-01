@@ -1,0 +1,22 @@
+{
+ "title": "Volcano popcorn",
+ "voice": {"ref": "fenrir", "exaggeration": 0.7, "temperature": 0.75, "pace": 3.2},
+ "lines": [
+  {"shot": "lower",  "say": "Lower|a giant steel pot|onto a volcano,", "gap": 0.25},
+  {"shot": "drill",  "say": "then drill|hundreds of shafts|down to the|magma,", "gap": 0.25},
+  {"shot": "pipe",   "say": "and slide in|copper pipes|to carry|the heat up."},
+  {"shot": "butter", "say": "Next,|drop in|skyscraper-sized|sticks of butter,", "gap": 0.2},
+  {"shot": "planes", "say": "and fly in|billions of|giant corn kernels."},
+  {"shot": "lid",    "say": "Slam on|the lid,|and lock it|down!", "gap": 0.35},
+  {"shot": "rise",   "say": "As the magma|rises,|the pot|begins to glow,"},
+  {"shot": "gauge",  "say": "and the|pressure builds,|and builds,", "gap": 0.15},
+  {"shot": "blow",   "say": "until the|whole thing|blows its top,", "gap": 1.8, "lead": 0.1},
+  {"shot": "rain",   "say": "and buries|the entire island|in popcorn.", "gap": 1.1},
+  {"say": "Congratulations!|You just made|the world's biggest|bowl of popcorn."}
+ ],
+ "shots": {"land": "lower:2+0.2", "rings": "drill:1+0.2", "shaft": "drill:2+0.1", "heatup": "pipe:2-0.05", "fill": "planes:2+0.1", "glow": "rise:2-0.05", "bury": "rain:2+0.3"},
+ "marks": {"blowAt": "blow:2+0.3"},
+ "hold": 1.8,
+ "hot": ["magma", "sticks of butter", "blows its top", "in popcorn", "bowl of popcorn"],
+ "music": {"mood": "playful", "key": "D", "climax": "blowAt"}
+}

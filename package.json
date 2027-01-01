@@ -1,0 +1,22 @@
+{
+  "name": "ai-slop-videos",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Turn one sentence into a vertical 3D 'impossible mega-engineering' short",
+  "scripts": {
+    "setup": "node tools/setup.mjs",
+    "film": "node tools/film.mjs",
+    "new": "node tools/new.mjs",
+    "test": "node tools/selftest.mjs"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "4.4.0",
+    "kokoro-js": "1.2.1",
+    "puppeteer-core": "26.3.0",
+    "spessasynth_core": "4.4.16",
+    "three": "0.188.0",
+    "topojson-client": "3.1.0",
+    "world-atlas": "2.0.2"
+  }
+}

@@ -1,0 +1,22 @@
+{
+ "title": "Earth snow globe",
+ "voice": {"ref": "fenrir", "exaggeration": 0.7, "temperature": 0.75, "pace": 3.2},
+ "lines": [
+  {"shot": "plan",    "say": "First, build|a glass sphere|sixteen thousand|kilometers wide."},
+  {"shot": "press",   "say": "Normal glass|would shatter,|so crush it|under extreme heat|and pressure."},
+  {"shot": "cut",     "say": "Then slice it|into giant|curved panels,"},
+  {"shot": "launch",  "say": "and launch them|into orbit.", "gap": 0.4},
+  {"shot": "join",    "say": "Thousands of|satellites|lock every piece|together."},
+  {"shot": "spin",    "say": "But there's|a problem.|The Earth is|still spinning,"},
+  {"shot": "engines", "say": "so fire up|rocket engines|to spin the shell|at the same speed!"},
+  {"shot": "bolt",    "say": "Next, bolt|giant snow machines|to the inside,"},
+  {"shot": "load",    "say": "and load them with|enough fake snow|to cover|every continent."},
+  {"shot": "handle",  "say": "Attach|a giant handle,", "gap": 0.2},
+  {"shot": "on",      "say": "and switch|everything on!", "gap": 0.6},
+  {"shot": "wow",     "say": "Congratulations!|You now own|the biggest snow globe|in the universe."},
+  {"shot": "shake",   "say": "Now give it|a good shake!"}
+ ],
+ "hold": 7.2,
+ "hot": ["a problem", "a giant handle", "fake snow", "a good shake", "the biggest snow globe"],
+ "music": {"mood": "wonder", "key": "D", "climax": "shake+0.95", "tension": [["spin", "engines"]]}
+}

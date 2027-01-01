@@ -1,0 +1,14 @@
+{
+ "title": "Working title",
+ "voice": {"ref": "fenrir", "exaggeration": 0.7, "temperature": 0.75, "pace": 3.2},
+ "lines": [
+  {"shot": "drop",   "say": "Lower|a giant steel ball|into the ocean,", "gap": 0.3},
+  {"shot": "close",  "say": "then check|the pressure."},
+  {"shot": "payoff", "say": "Congratulations!|You just made|the world's biggest|bath toy."}
+ ],
+ "shots": {},
+ "marks": {"splash": "drop:2+0.45"},
+ "hold": 2.6,
+ "hot": ["bath toy"],
+ "music": {"mood": "playful", "key": "D", "climax": "payoff"}
+}
