@@ -29,6 +29,8 @@ Mistakes made while building these films, and what fixed them. Add to this list 
 - **A splash looked like a neat donut.** Vary launch speed, distance, size and life of every puff.
 - **A close-up showed only bare ground.** Most of the object should already be finished; animate only the last few pieces.
 
+- **Solar panels looked pink, then blinding.** Flat metal mirrors whatever glowing panel it faces. Turn it, or use a dark, rougher material.
+
 ## Rendering
 - Browser windows that load at the same moment can time out. They start 2.5 s apart, missing frames are retried, and frames are checked before encoding.
 - Old frames must not be mixed with new ones. `render.mjs` keeps a fingerprint of the code and timeline, and starts over when it changes.

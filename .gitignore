@@ -7,3 +7,4 @@ __pycache__/
 *.pyc
 *.mp4
 .claude/settings.local.json
+films/selftest-*/

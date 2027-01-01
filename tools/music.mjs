@@ -107,8 +107,8 @@ const b=fs.readFileSync(SOUNDFONT);await BasicSoundBank.ready;const bank=SoundBa
 const len=Math.ceil(DUR*SR),stems=[...new Set(Object.keys(ev).map(i=>I[i][0]))],info={};
 for(const st of stems){
  const names=Object.keys(ev).filter(i=>I[i][0]===st),syn=new SpessaSynthProcessor(SR,{effectsEnabled:false,eventsEnabled:false,maxBufferSize:128});await syn.ready;syn.soundBankManager.addSoundBank(bank,'main');
- const chan=names.map((_,i)=>i>=9?i+1:i),all=[];let need=Math.max(...chan)+1;
- names.forEach((n,i)=>{const ch=I[n][3]?9:chan[i];if(I[n][3]&&names.slice(0,i).some(m=>I[m][3]))all.ch2=true;ev[n].forEach(e=>all.push([...e,ch,n]))});
+ const chan=names.map((_,i)=>i>=9?i+1:i),all=[];
+ names.forEach((n,i)=>{const ch=I[n][3]?9:chan[i];ev[n].forEach(e=>all.push([...e,ch,n]))});
  // two drum kits in one stem need two renders: give each kit its own pass
  const passes=names.filter(n=>I[n][3]).length>1?[names.filter(n=>n!=='power'),['power']]:[names];const L=new Float32Array(len),Rr=new Float32Array(len);
  for(const ps of passes){const sy=passes.length>1?new SpessaSynthProcessor(SR,{effectsEnabled:false,eventsEnabled:false,maxBufferSize:128}):syn;if(sy!==syn){await sy.ready;sy.soundBankManager.addSoundBank(bank,'main')}
